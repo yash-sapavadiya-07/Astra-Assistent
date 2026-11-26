@@ -10,6 +10,8 @@
 ![x64](https://img.shields.io/badge/Architecture-x64-2EA44F)
 ![AI](https://img.shields.io/badge/AI-NVIDIA%20NIM-76B900?logo=nvidia&logoColor=white)
 
+  <p><a href="https://drive.google.com/drive/folders/1J0b2iOQxA9jvHAFVkufclKs-w0YSzdUc?usp=sharing"><strong>Open the Astra Google Drive folder</strong></a></p>
+
 </div>
 
 Astra is a Windows 11 desktop companion built with C# and WPF on .NET 10. It combines a floating animated husky, an always-on local wake listener, an NVIDIA-powered assistant, Windows actions, system monitoring, and a local female spoken voice.
